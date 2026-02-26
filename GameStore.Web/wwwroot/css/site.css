@@ -1,0 +1,35 @@
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+    min-height: 100vh;
+}
+
+.dark-theme {
+    background-color: #1a1a1a !important;
+    color: #f8f9fa !important;
+}
+
+    .dark-theme .news-card {
+        background-color: #2a2a2a;
+        border-color: #444;
+    }
+
+    .dark-theme .navbar {
+        background-color: #333 !important;
+        border-bottom: 1px solid #444;
+    }
+
+    .dark-theme .nav-link {
+        color: #ddd !important;
+    }
+
+.light-theme {
+    background-color: #ffffff;
+    color: #212529;
+}
+
+.news-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}

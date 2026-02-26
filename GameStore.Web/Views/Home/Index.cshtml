@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Reading Settings";
+    var currentTheme = ViewBag.CurrentTheme as string;
+}
+
+<h2>@ViewData["Title"]</h2>
+<p>Choose how you want to read our blog:</p>
+
+<form asp-controller="Settings" asp-action="SaveTheme" method="post" class="mt-4">
+    <div class="mb-3">
+        <label class="form-label">Select Theme</label>
+        <select name="theme" class="form-select" style="max-width: 200px;">
+            <!option value="light" @(currentTheme == "light" ? "selected" : "")>Light Mode</!option>
+            <!option value="dark" @(currentTheme == "dark" ? "selected" : "")>Dark Mode</!option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-primary">Save Preferences</button>
+</form>
